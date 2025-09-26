@@ -122,6 +122,53 @@ class Quiz1 extends StatelessWidget {
               ),
             ),
             SizedBox(height: 40),
+            Stack(
+              clipBehavior: Clip.none,
+              children: [
+                Container(
+                  width: 900,
+                  height: 100,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.all(Radius.circular(20)),
+                    image: DecorationImage(
+                      image: AssetImage("gambar/card.jpg"),
+                      fit: BoxFit.fill,
+                    ),
+                  ),
+                ),
+                Positioned(
+                  left: 15,
+                  bottom: 30,
+                  child: Image.asset("gambar/figure1.png", width: 90),
+                ),
+                Positioned(
+                  right: 110,
+                  top: 20,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        "You are doing great",
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                          color: Colors.blue,
+                          fontSize: 15,
+                        ),
+                      ),
+                      Text(
+                        "keep it up",
+                        style: TextStyle(color: Colors.grey, fontSize: 12),
+                      ),
+                      Text(
+                        "stick to your plan",
+                        style: TextStyle(color: Colors.grey, fontSize: 12),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+            SizedBox(height: 30),
           ],
         ),
       ),
